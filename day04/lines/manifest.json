@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "tr-b1-day04-s01",
+   "fr": "Bence bu karar doğru değil.",
+   "ar": "في رأيي القرار ده مش صح",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "tr-b1-day04-s02",
+   "fr": "Bana göre erken kalkmak önemli.",
+   "ar": "بالنسبالي، القومة بدري مهمة",
+   "bytes": 18048
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "tr-b1-day04-s03",
+   "fr": "Benim fikrimce film kötüydü.",
+   "ar": "في رأيي الفيلم كان وحش",
+   "bytes": 18624
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "tr-b1-day04-s04",
+   "fr": "Sana katılmıyorum, farklı düşünüyorum.",
+   "ar": "مش متفق معاك، أنا شايف غير كده",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "tr-b1-day04-s05",
+   "fr": "Kesinlikle haklısın.",
+   "ar": "معاك حق تماماً",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "tr-b1-day04-s06",
+   "fr": "Bence bu plan işe yaramaz.",
+   "ar": "أنا شايف إن الخطة دي مش هتنفع",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "tr-b1-day04-s07",
+   "fr": "Olabilir ama emin değilim.",
+   "ar": "ممكن، بس مش متأكد",
+   "bytes": 18048
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "tr-b1-day04-s08",
+   "fr": "Bana kalırsa evde kalalım.",
+   "ar": "من وجهة نظري، نفضل في البيت",
+   "bytes": 16128
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "tr-b1-day04-s09",
+   "fr": "Bu konuda farklı görüşlerimiz var.",
+   "ar": "عندنا آراء مختلفة في الموضوع ده",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "tr-b1-day04-s10",
+   "fr": "Ne düşünürsen düşün, kararımı değiştirmem.",
+   "ar": "مهما تفكر، مش هغير قراري",
+   "bytes": 22272
+  }
+ ]
+}

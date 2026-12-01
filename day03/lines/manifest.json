@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "tr-b1-day03-s01",
+   "fr": "Doktora güvenmek lazım.",
+   "ar": "لازم تثق في الدكتور",
+   "bytes": 15552
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "tr-b1-day03-s02",
+   "fr": "Kardeşim futbola çok meraklı.",
+   "ar": "أخويا مهتم أوي بالكورة",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "tr-b1-day03-s03",
+   "fr": "Bu konudan bahsettik.",
+   "ar": "اتكلمنا عن الموضوع ده",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "tr-b1-day03-s04",
+   "fr": "Babam işten emekli oldu.",
+   "ar": "بابا اتقاعد من الشغل",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "tr-b1-day03-s05",
+   "fr": "Anneme benziyorum.",
+   "ar": "أنا شبه أمي",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "tr-b1-day03-s06",
+   "fr": "Otobüsten son durakta indim.",
+   "ar": "نزلت من الأتوبيس في آخر محطة",
+   "bytes": 15168
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "tr-b1-day03-s07",
+   "fr": "Arkadaşımın düğününe katıldım.",
+   "ar": "حضرت فرح صاحبي",
+   "bytes": 16512
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "tr-b1-day03-s08",
+   "fr": "Bu konuyla ilgilenmiyorum.",
+   "ar": "أنا مش مهتم بالموضوع ده",
+   "bytes": 13824
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "tr-b1-day03-s09",
+   "fr": "Türkçe öğrenmeye devam ediyorum.",
+   "ar": "مكمل أتعلم التركي",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "tr-b1-day03-s10",
+   "fr": "Sınava hazırlanıyorum.",
+   "ar": "بجهز للامتحان",
+   "bytes": 12864
+  }
+ ]
+}
