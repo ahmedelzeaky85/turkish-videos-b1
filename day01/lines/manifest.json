@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 1,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "tr-b1-day01-s01",
+   "fr": "Hasta olduğum için işe gidemedim.",
+   "ar": "علشان كنت تعبان، ما قدرتش أروح الشغل",
+   "bytes": 16704
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "tr-b1-day01-s02",
+   "fr": "Eve geldiğimde yemek yapmaya başladım.",
+   "ar": "لما وصلت البيت، بدأت أطبخ",
+   "bytes": 19008
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "tr-b1-day01-s03",
+   "fr": "Film başlayınca telefonumu kapattım.",
+   "ar": "لما الفيلم بدأ، قفلت التليفون",
+   "bytes": 19008
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "tr-b1-day01-s04",
+   "fr": "Türkiye'ye geldiğimden beri çok şey öğrendim.",
+   "ar": "من وقت ما جيت تركيا، اتعلمت حاجات كتير",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "tr-b1-day01-s05",
+   "fr": "Sınava çalışmadığım için başarısız oldum.",
+   "ar": "علشان ما ذاكرتش للامتحان، رسوبت",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "tr-b1-day01-s06",
+   "fr": "Otobüsü kaçırınca taksi tuttum.",
+   "ar": "لما فوت الأتوبيس، أخدت تاكسي",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "tr-b1-day01-s07",
+   "fr": "Yemek bitince hesabı istedim.",
+   "ar": "لما الأكل خلص، طلبت الحساب",
+   "bytes": 18624
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "tr-b1-day01-s08",
+   "fr": "Parası olmadığı için alamadı.",
+   "ar": "علشان معاهوش فلوس، ما قدرش يشتري",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "tr-b1-day01-s09",
+   "fr": "Annemi gördüğümde çok sevindim.",
+   "ar": "لما شفت أمي، فرحت أوي",
+   "bytes": 19008
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "tr-b1-day01-s10",
+   "fr": "Yağmur başlayınca eve döndük.",
+   "ar": "لما الدنيا مطرت، رجعنا البيت",
+   "bytes": 16128
+  }
+ ]
+}

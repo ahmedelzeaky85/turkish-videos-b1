@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "tr-b1-day02-s01",
+   "fr": "Bu köprü yüz yıl önce yapılmış.",
+   "ar": "الكوبري ده اتبنى من مية سنة",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "tr-b1-day02-s02",
+   "fr": "Kapı her akşam saat onda kilitleniyor.",
+   "ar": "الباب بيتقفل كل ليلة الساعة عشرة",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "tr-b1-day02-s03",
+   "fr": "Bu ürün Türkiye'de üretiliyor.",
+   "ar": "المنتج ده بيتصنع في تركيا",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "tr-b1-day02-s04",
+   "fr": "Kitap milyonlarca kez okundu.",
+   "ar": "الكتاب اتقرا ملايين المرات",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "tr-b1-day02-s05",
+   "fr": "Karar yarın açıklanacak.",
+   "ar": "القرار هيتعلن بكرة",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "tr-b1-day02-s06",
+   "fr": "Maç yağmur yüzünden iptal edildi.",
+   "ar": "الماتش اتلغى بسبب المطر",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "tr-b1-day02-s07",
+   "fr": "Bu dil dünyada yaygın konuşuluyor.",
+   "ar": "اللغة دي بيتكلم بيها كتير في العالم",
+   "bytes": 19008
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "tr-b1-day02-s08",
+   "fr": "Hırsız polis tarafından yakalandı.",
+   "ar": "الحرامي اتقبض عليه من البوليس",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "tr-b1-day02-s09",
+   "fr": "Yeni yol gelecek sene tamamlanacak.",
+   "ar": "الطريق الجديد هيتخلص السنة الجاية",
+   "bytes": 20544
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "tr-b1-day02-s10",
+   "fr": "Davetiyeler postayla gönderildi.",
+   "ar": "الدعوات اتبعتت بالبريد",
+   "bytes": 19392
+  }
+ ]
+}
